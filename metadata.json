@@ -1,0 +1,6 @@
+{
+  "name": "Sikar Drive 3D",
+  "description": "Open-world 3D Indian vehicle driving simulator set in Sikar, Rajasthan with procedural PBR graphics, interactive vehicles, and Web Audio synthesis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
